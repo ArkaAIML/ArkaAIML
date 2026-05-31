@@ -114,7 +114,7 @@ graph LR;
 # Connect
 
 * GitHub: https://github.com/ArkaAIML
-* LinkedIn: YOUR_LINK
+* LinkedIn: www.linkedin.com/in/arka-banerjee-942295375
 * Portfolio: COMING_SOON
 
 ---
